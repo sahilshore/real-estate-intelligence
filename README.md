@@ -162,7 +162,7 @@ Confirm that `Real-State-App/DataSets/pipeline.pkl` is a binary model file rathe
 ### 3. Create and activate a virtual environment
 
 ```bash
-python -m venv .venv
+python3.14 -m venv .venv
 ```
 
 **macOS/Linux**
@@ -174,14 +174,19 @@ source .venv/bin/activate
 **Windows PowerShell**
 
 ```powershell
+py -3.14 -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
 ### 4. Install application dependencies
 
+Use Python 3.14 for the app; the dependencies are aligned with the saved scikit-learn model:
+
 ```bash
 pip install -r Real-State-App/requirements.txt
 ```
+
+For Streamlit Community Cloud, select **Python 3.14** in the app's **Advanced settings** before deploying. The old dependency pins are not compatible with the Python version used in the deployment logs.
 
 ### 5. Start Streamlit
 
