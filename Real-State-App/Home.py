@@ -10,29 +10,20 @@ st.write(
     "Explore property prices, market trends, and recommendations for Gurgaon."
 )
 
-st.subheader("Choose a tool")
+st.subheader("Available tools")
 
 price, analysis, recommendations = st.columns(3)
 
 with price:
-    st.page_link(
-        "pages/1_Price Predictor.py",
-        label="Price Predictor",
-        icon="💰",
-    )
+    st.markdown("### 💰 Price Predictor")
+    st.write("Estimate a property's price from its features.")
 
 with analysis:
-    st.page_link(
-        "pages/2_Analysis App.py",
-        label="Market Analysis",
-        icon="📊",
-    )
+    st.markdown("### 📊 Market Analysis")
+    st.write("Explore Gurgaon property prices and market trends.")
 
 with recommendations:
-    st.page_link(
-        "pages/3_Recommend_Appartments.py",
-        label="Property Recommendations",
-        icon="🏘️",
-    )
+    st.markdown("### 🏘️ Property Recommendations")
+    st.write("Find nearby and similar properties.")
 
 st.sidebar.info("Choose a tool from the sidebar to get started.")
