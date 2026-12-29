@@ -118,7 +118,7 @@ The main analytical dataset is built through the following progression:
 ├── Data Visualization/            # Visualization and recommender notebooks
 └── Real-State-App/
     ├── Home.py                    # Streamlit landing page
-    ├── Pages/
+    ├── pages/
     │   ├── 1_Price Predictor.py
     │   ├── 2_Analysis App.py
     │   └── 3_Recommend_Appartments.py
@@ -195,7 +195,7 @@ cd Real-State-App
 streamlit run Home.py
 ```
 
-Streamlit discovers the pages in `Real-State-App/Pages/`. Use the sidebar to switch between prediction, analysis, and recommendations.
+Streamlit discovers the pages in `Real-State-App/pages/`. Use the sidebar to switch between prediction, analysis, and recommendations.
 
 ## Reproduce the analysis workflow
 
